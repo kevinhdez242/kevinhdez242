@@ -1,0 +1,1 @@
+<p align="center"><a href="https://kevinhdez.com"><img width="33%" src="./kev.svg" alt="KEV"></a><a href="https://www.instagram.com/keeviiinoo/"><img width="33%" src="./art.svg" alt="ART"></a><a href="https://github.com/kevinhdez242?tab=repositories"><img width="33%" src="./archive.svg" alt="ARCHIVE"></a></p>
