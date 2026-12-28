@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="490" viewBox="0 0 600 490">
+<defs><filter id="paper"><feTurbulence baseFrequency=".48 .16" numOctaves="3" seed="2"/><feColorMatrix type="saturate" values="0"/></filter>
+<filter id="ink" x="-25%" y="-50%" width="150%" height="200%"><feTurbulence baseFrequency=".037 .061" numOctaves="3" seed="8" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="11" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="1.55"/></filter></defs>
+<rect width="600" height="490" fill="#f5f3ed"/><rect width="600" height="490" filter="url(#paper)" opacity=".115"/>
+<g fill="#0c0b0a" text-anchor="middle"><text transform="translate(300 263) scale(1.29 1)" font-family="Georgia,serif" font-weight="900" font-size="61" stroke="#0c0b0a" stroke-linejoin="round" stroke-width="6" letter-spacing="4" filter="url(#ink)">ART</text>
+<path transform="translate(300 420) scale(.65)" d="M0 -23 Q2 -2 17 0 Q2 2 0 23 Q-2 2 -17 0 Q-2 -2 0 -23"/></g></svg>
